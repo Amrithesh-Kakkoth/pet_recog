@@ -1,0 +1,5 @@
+matplotlib==3.10.8
+numpy==2.3.5
+pillow==12.0.0
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
